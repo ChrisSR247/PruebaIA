@@ -1,0 +1,9 @@
+reconocimiento/face311/
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.dll
+*.pyd
